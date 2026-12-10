@@ -40,4 +40,4 @@ El codigo fuente se encuentra organizado en el archivo principal `gestion_contac
 ## Instrucciones de Ejecucion
 
 1. Clonar o descargar este repositorio en el equipo local
-2. python gestion_contactos.py
+2. python gestio_contactos.py
