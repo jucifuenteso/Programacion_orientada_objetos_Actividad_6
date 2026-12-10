@@ -37,3 +37,7 @@ El codigo fuente se encuentra organizado en el archivo principal `gestion_contac
 
 - Python 3.10
 - Libreria `tkinter`
+## Instrucciones de Ejecucion
+
+1. Clonar o descargar este repositorio en el equipo local
+2. python gestion_contactos.py
